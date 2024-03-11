@@ -10,7 +10,7 @@ Welcome to the display-posts-shortcode-remote wiki!
 The plugin was forked from [Display-Posts-Shortcode-Remote](https://github.com/shazahm1/Display-Posts-Shortcode-Remote), modified, and customized by the Webcom team to add functionality and styles that did not exist in the original plugin.
 
 # Installation
-You can download the plugin from here and install it directly into your WordPress or clone the [display-posts-shortcode-remote](https://github.com/UCF/display-posts-shortcode-remote) rrepository into your local development environment within your WordPress installation's plugins/ directory: 
+You can download the plugin from [here](https://github.com/UCF/display-posts-shortcode-remote/archive/refs/heads/master.zip) and install it directly into your WordPress or clone the [display-posts-shortcode-remote](https://github.com/UCF/display-posts-shortcode-remote) repository into your local development environment within your WordPress installation's plugins/ directory: 
 ```git clone https://github.com/UCF/display-posts-shortcode-remote```
 
 # Requirements
